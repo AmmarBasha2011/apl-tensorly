@@ -1,20 +1,20 @@
 {
-  "name": "tensorly",
-  "package": "tensorly",
-  "version": "1.0.0",
-  "title": "مكتبة tensorly — مكتبة tensorly للغة APL للغة APL",
-  "description": "مكتبة tensorly للغة APL. كلمات عربية للغة APL تلف حزمة tensorly.",
-  "entry": "tensorly_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tensorly"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tensorly"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tensorly"
+ "name": "tensorly",
+ "package": "tensorly",
+ "version": "1.0.0",
+ "title": "مكتبة tensorly للغة APL",
+ "description": "مكتبة tensorly للغة APL. كلمات عربية للغة APL تلف حزمة tensorly.",
+ "entry": "tensorly_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tensorly"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tensorly"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tensorly"
 }
